@@ -17,6 +17,8 @@ Como el inglés no es el único idioma del mundo luego se creó el "extended ASC
 
 La cuestión es, que el estandar de la arquitectura de las computadoras, y de los compiladores, traspiladores e intérpretes (son los programas que traducen tu código a lenguaje de computadora), se manejan en el estandar de UTF-8, osea ASCII de 8 bits.
 
+Si querés saber más sobre el sistema binario (y el hexadecimal, que es el que usamos para definir colores - `#000000` = negro, `#FFFFFF` = blanco, `#FF0000` = rojo, etc...) te recomiendo este [video](https://www.youtube.com/watch?v=g9-MRBBcvdg&list=RDCMUCeidauAIxx_JeNcrleaPDqw&start_radio=1&rv=g9-MRBBcvdg&t=15)
+
 **En Resumen**
 **Todos nuestros archivos, nuestras variables, nombres de clases, etc. deberían contener únicamente los caracteres del inglés**
 Podemos usar más caracteres en los textos de nuestro sitio, pero lo más seguro para garantizar que se lean bien en todos los dispositivos, es "escaparlos". Por ejemplo, si querés escribir _ñandú_ en el texto de una página (repito, solo en los textos, para nombres de archivos, variables, etc. quedate con el ASCII), vas a tener que escribirlo así : _&ntilde;and&uacute;_ (ñ = &ntilde; + and + ú = &uacute;).
