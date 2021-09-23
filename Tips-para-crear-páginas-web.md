@@ -25,7 +25,7 @@ Como es una paja tremenda, tenemos herramientas que lo hacen por nosotrxs. Por e
 ## Estilado
 Acá algunos tips de css que son medio estandar:
 * Evitar tener bloques de texto que vayan de una punta de la pantalla a la otra. Fijate que todas las páginas (incluso las de los libros) tienen un espacio muerto a la izquierda y a la derecha. Resulta más relajante a la vista y más fácil de leer
-... more to come
+* ... more to come
 
 ## Github pages
 Si vas a las _settings_ de tu repo, abajo a la izquierda está la opción _pages_. En _source_, elegí _main_. Con eso, github te da una url para que cualquier persona pueda ver tu página sin tener que bajarse los archivos a su compu. Y listo, ya tenés tu primer sitio web online! (Acordate, para que esto funcione correctamente, tenés que tener un archivo `index.html` en la raíz del repositorio)
