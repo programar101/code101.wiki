@@ -37,3 +37,36 @@ Siempre es dificil decidir cómo organizar tus archivos, te dejo acá la conveci
 [Guidelines](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/Dealing_with_files)
 Aclaración: en el repositorio, todos estos directorios deberían en el primer nivel, **no** adentro de una carpeta "miproyecto"
 Por ejemplo [acá](https://github.com/programar101/code101intro) podés encontrar el index.html sin tener que entrar a ninguna carpeta.
+
+## Indentación
+el estandar es que todo lo que este adentro de un tag, este a la misma altura que su padre + un tab. osea
+
+entonces
+MAL:
+```    
+    <div>
+<p>hola</p>
+    <div>
+```
+
+
+BIEN:
+```
+    <div>
+        <p>hola</p>
+    <div>
+```
+
+tambien se acostumbra a que cada elemento vaya en una linea separada, excepto tags como `span`, `strong`, etc
+
+en vez de
+```
+<p>este es un texto</p><img src.../>
+```
+sería
+```
+<p>este es un texto</p>
+<img src.../>
+```
+
+la mayoria de las IDE tienen un atajo en el teclado para hacer eso automaticamente. en paginas chicas quizas no se ve el beneficio, pero cuando el archivo empieza a leer, ayuda bastante a la hora de leer el codigo.
